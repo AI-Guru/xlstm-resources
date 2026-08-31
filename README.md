@@ -43,7 +43,7 @@ The first GitHub repositories that implement xLSTM are:
 
 Thanks Bastian Best for the list!
 
-Inference kernels for microcontrollers, in C99:
+Inference kernels for embedded targets, in C99:
 
 - https://github.com/raws-labs/xlstm.c ![GitHub Repo stars](https://img.shields.io/github/stars/raws-labs/xlstm.c?style=social)
 
